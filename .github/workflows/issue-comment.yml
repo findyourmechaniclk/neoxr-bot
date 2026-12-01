@@ -1,6 +1,7 @@
 name: New Issue Notifier
 
 on:
+  workflow_dispatch:
   issues:
     types: [opened]
 
